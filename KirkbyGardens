@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kirkby Gardens | MJ Gardening Services</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #1f1f1f;
+  color: #ffffff;
+}
+header {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+              url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6');
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px;
+  text-align: center;
+}
+header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+header p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+.button {
+  background: #4CAF50;
+  color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+section {
+  padding: 50px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+h2 {
+  color: #7CFC98;
+  margin-bottom: 20px;
+}
+.services li {
+  margin-bottom: 10px;
+}
+footer {
+  background: #121212;
+  padding: 30px 20px;
+  text-align: center;
+}
+.social a {
+  color: #7CFC98;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>KIRKBY GARDENS</h1>
+  <p>MJ Gardening Services</p>
+  <p>Local • Reliable • Professional Garden Care</p>
+  <a class="button" href="PASTE_BOOKING_LINK_HERE">Request a Booking</a>
+</header>
+
+<section>
+  <h2>Our Services</h2>
+  <ul class="services">
+    <li>✔️ Regular Garden Maintenance</li>
+    <li>✔️ One-Off Garden Tidy-Ups</li>
+    <li>✔️ Overgrown Garden Clearances</li>
+    <li>✔️ Winter Garden Maintenance</li>
+    <li>✔️ Hedge & Bush Trimming</li>
+    <li>✔️ Lawn Care</li>
+    <li>✔️ Leaf Clearing & Waste Removal</li>
+    <li>✔️ Grounds Maintenance</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Areas We Cover</h2>
+  <p>Kirkby • Melling • Maghull • Fazakerley</p>
+</section>
+
+<section>
+  <h2>Book Online</h2>
+  <p>Request a booking easily using our online form.  
+  Upload photos, choose services and preferred dates.</p>
+  <a class="button" href="PASTE_BOOKING_LINK_HERE">Request a Booking</a>
+</section>
+
+<footer>
+  <p>© Kirkby Gardens – MJ Gardening Services</p>
+  <div class="social">
+    <a href="https://www.facebook.com/kirkbygardens">Facebook</a>
+    <a href="https://www.instagram.com/kirkbygardens">Instagram</a>
+  </div>
+</footer>
+
+</body>
+</html>
